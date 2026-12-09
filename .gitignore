@@ -1,0 +1,14 @@
+# 本地数据：题库数据库与题目图片，属于个人学习数据，不提交
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
