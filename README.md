@@ -13,8 +13,9 @@
 
 ## 启动
 
+在项目目录下执行：
+
 ```powershell
-cd C:\Users\wsy\claude\cuotiben
 python -m pip install -r requirements.txt
 python run.py
 ```
