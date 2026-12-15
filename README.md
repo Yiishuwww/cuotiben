@@ -20,7 +20,7 @@ python -m pip install -r requirements.txt
 python run.py
 ```
 
-然后电脑浏览器打开 http://127.0.0.1:8000 。也可以双击 `start.bat`。
+然后电脑浏览器打开 http://127.0.0.1:8000 。Windows 下也可以直接双击 `start.bat`，服务启动后会自动打开浏览器。
 
 ## 手机访问
 
